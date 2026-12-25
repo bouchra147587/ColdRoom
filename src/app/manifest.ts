@@ -1,0 +1,1 @@
+export default function manifest(){return{name:'ColdRoom Pro',short_name:'ColdRoom',start_url:'/',display:'standalone' as const,background_color:'#f3f5f8',theme_color:'#0f2444',icons:[192,512].map(s=>({src:`/icon-${s}.png`,sizes:`${s}x${s}`,type:'image/png'}))}}

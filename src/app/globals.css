@@ -1,0 +1,25 @@
+@import "tailwindcss";
+body{background:#f3f5f8;color:#0f2444;font-family:'Source Sans 3',sans-serif}
+[dir=rtl] body{font-family:Cairo,sans-serif}
+.card{background:#fff;border:1px solid #dde3ec;border-radius:10px;padding:1rem;overflow-x:auto}
+.btn{border:1px solid #1d5fd6;color:#1d5fd6;border-radius:6px;padding:.4rem .9rem;background:#fff;cursor:pointer}
+input,select{border:1px solid #cbd3df;border-radius:6px;padding:.3rem .5rem;width:100%;background:#fff;min-width:4.5rem}
+input[type=checkbox]{width:auto;min-width:0}
+table{width:100%;font-size:.9rem}th,td{padding:.4rem;text-align:start;border-bottom:1px solid #e5e9f0}
+@media print{.no-print{display:none!important}body{background:#fff}}
+.print-only{display:none}@media print{.print-only{display:block}}
+
+@media (max-width:767px){
+ input,select{font-size:16px;min-height:44px}
+ input[type=checkbox]{min-height:0;width:20px;height:20px}
+ .btn{min-height:44px}
+}
+@media screen and (max-width:767px){
+ table,tbody,tr,td,tbody th{display:block;width:100%}
+ thead{display:none}
+ tbody tr{border:1px solid #dde3ec;border-radius:10px;padding:.5rem;margin-bottom:.6rem}
+ td{display:grid;grid-template-columns:38% 1fr;gap:.5rem;align-items:center;border:0;overflow-wrap:anywhere}
+ td::before{content:attr(data-label);color:#64748b;font-size:.8rem}
+ td>*{grid-column:2;min-width:0}
+ td:empty{display:none}
+}
